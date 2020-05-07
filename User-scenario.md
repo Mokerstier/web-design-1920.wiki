@@ -4,10 +4,12 @@ Naam: Roger Ravelli
 Woonplaats: Amsterdam
 
 Beroep/bezigheden: 
-- Voormalig specialist duurzame energie (*WKO) 
+- Voormalig specialist duurzame energie (*_WKO_) 
 - tegenwoordig beeldhouwer 
 - stagiair/consult bij Q42.
 Aandoening: Erfelijke oogaandoening, Maculadegeneratie
+
+*_WKO_ - Warmte koud opslag iets met warmtepompen.
 
 Roger is sinds een jaar of tien langzaam blind aan het worden. Inmiddels is hij op het punt beland dat hij de overstap aan het maken is van *inzoom-software* naar *screen readers*. Tot voor kort was hij een specialist op het gebied van duurzame energie. Maar omdat hij geen technische tekeningen, ingewikkelde tabellen, of grafieken meer kan lezen, houdt dat op.
 
