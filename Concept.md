@@ -1,0 +1,3 @@
+In deze voor Roger persoonlijk ontworpen web-app kan een URL van een site worden ingevoerd, waarna door middel van lighthouse een audit wordt uitgevoerd op de website. Op de server wordt de data die terug komt van de audit bewerkt zodat de resultaten voor Roger makkelijk zijn te begrijpen. Omdat Roger voornamelijk geïnteresseerd is in de gegevens over toegankelijkheid is dit ook de data die we terugsturen naar de browser.
+
+Als de score van de toegankelijkheid in beeld komt is er af te lezen wat de uitkomst is en wordt door middel van geluid feedback gegeven over de score. Hierdoor is het in een ooropslag duidelijk of de resultaten positief (applaus) zijn of negatief (boe geroep).
