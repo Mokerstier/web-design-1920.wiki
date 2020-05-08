@@ -32,7 +32,7 @@ Frustratie: is niet altijd duidelijk of iets niet lukt, omdat het slecht ontworp
 
 
 ## Hoe wil Roger de website bedienen?
-In [interviews en tests] geeft Roger aan dat hij het zicht wat hij nog heeft zo veel mogelijk wil blijven gebruiken.
+In [interviews en tests](https://github.com/Mokerstier/web-design-1920/wiki/1.0-Eerste-interview) geeft Roger aan dat hij het zicht wat hij nog heeft zo veel mogelijk wil blijven gebruiken.
 De screen reader wil hij als ondersteuning inzetten maar niet afhankelijk zijn van deze "irritante" technologie.
 
 ## Waarom wil Roger dit?
