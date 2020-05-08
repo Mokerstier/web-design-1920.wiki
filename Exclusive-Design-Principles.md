@@ -21,7 +21,11 @@ Als nonsens heb ik functioneel geluidseffecten toegevoegd als feedback. Het slui
 - Study situation
   - Door gericht te kijken naar wat Roger wel en niet goed kan is het design zo veel mogelijk naar zijn wensen aangepast.
 - Ignore conventions
-  - Na wat onderzoek naar tabellen en toegankelijkheid ben ik erachter gekomen dat de aria-labels een goede toevoeging kunnen zijn maar inde praktijk Roger meer baat heeft bij een custom screen reader die speciaal wordt ingericht om tabellen voor te lezen
+  - Na wat [onderzoek](https://www.accessibility.nl/kennisbank/artikelen/toegankelijke-datatabellen) naar tabellen en toegankelijkheid ben ik erachter gekomen dat de aria-labels een goede toevoeging kunnen zijn maar inde praktijk Roger meer baat heeft bij een custom screen reader die speciaal wordt ingericht om tabellen voor te lezen
+
+Stukje over tabellen en accessibility
+https://www.accessibility.nl/kennisbank/artikelen/toegankelijke-datatabellen
+
 - Prioritise identity
   - Roger geeft tijdens interviews al aan dat hij de screen reader als bijkomstigheid ziet en er niet afhankelijk van wilt zijn het is daarom zaak de interface zo veel mogelijk aan zijn wensen aan te passen, zodat hij met het zicht dat hij nog heeft de website goed kan bedienen.
 - Add nonsense 
