@@ -16,3 +16,9 @@ Er was in eerste instantie nog gekozen om kleur te gebruiken in de feedback (sco
 
 ## Add nonsense
 Als nonsens heb ik functioneel geluidseffecten toegevoegd als feedback. Het sluit het beste aan bij Roger omdat zijn zicht beperkt is en nu dus in een ooropslag al kan afleiden of de accessibility test een positieve of negative uitslag geeft. De feedback werd door Roger goed ontvangen.
+
+## Conclusies
+- Study situation
+ - Door gericht te kijken naar wat Roger wel en niet goed kan is het design zo veel mogelijk naar zijn wensen aangepast.
+- Ignore conventions
+ - Na wat onderzoek naar tabellen en toegankelijkheid ben ik erachter gekomen dat de aria-labels een goede toevoeging kunnen zijn maar inde praktijk Roger meer baat heeft bij een custom screen reader die speciaal wordt ingericht om tabellen voor te lezen
