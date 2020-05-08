@@ -39,3 +39,7 @@ De screen reader wil hij als ondersteuning inzetten maar niet afhankelijk zijn v
 Roger loopt stage bij Q42 als expert/consultant op het gebied van toegankelijkheid. Daarom is de web-app uitermate geschikt voor hem om als uitgangspositie te nemen aan het begin van een consult. De resultaten van de app kunnen door Roger worden gebruikt om richting te geven aan het gesprek.
 
 Bron: [interview met Roger](https://github.com/Mokerstier/web-design-1920/wiki/1.0-Eerste-interview#welke-tech-oplossingen-gebruikt-hij)
+
+## Context Scenario
+Roger Ravelli heeft vandaag een consult voor een klant van Q42, na een kennismaking met de klant gaat de meeting van start. Roger opent zijn persoonlijke ally-tester website op zijn mobiel om de website van de klant te onderwerpen aan een technische toegankelijkheid test. Omdat de website speciaal voor hem is ontworpen kan hij er uitstekend mee overweg. De pagina is simpel maar doeltreffend. Roger voert de URL van de klant in op de pagina en gaat rustig onderuit zitten; "En nu wachten we even af wat de toegankelijkheid test oplevert" zegt hij met een glimlach.
+De klant zit vol spanning af te wachten. Na enkele seconden klinkt er een applaus vanuit zijn mobiel. "Ok" zegt Roger, "En nu de echte test". Hij legt uit dat de technische zaken goed zijn geregeld maar hoe zit het met de echte toegankelijkheid. Met de uitkomsten van de ally-tester op zak kan Roger beginnen aan een persoonlijke onderwerping van de website van de klant.
